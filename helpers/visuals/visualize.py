@@ -17,7 +17,7 @@ class Visualizer:
 
         labels = list(methods_used)
 
-        plt.style.use("seaborn-dark")
+        plt.style.use("seaborn-v0_8-dark")
         x = np.arange(len(labels))
         width = 0.35
 

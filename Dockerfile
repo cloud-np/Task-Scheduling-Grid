@@ -1,10 +1,10 @@
 # Dockerfile, Image, Container
-FROM python:3.10
+FROM python:3.12
 
 ADD algos/ algos/.
 ADD classes/ classes/.
 ADD helpers/ helpers/.
-ADD run_algos.ipynb .
+ADD test_run_algos.ipynb .
 ADD main.py .
 
 
